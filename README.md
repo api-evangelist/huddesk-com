@@ -64,23 +64,176 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HUD Desk is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+HUD Desk provides a data platform aggregating HUD multifamily credit information, including NSPIRE scores, FHA BF90 mortgage details, and LIHTC cohort data. The service unifies official HUD datasets, crosswalks iREMS records, and offers searchable APIs for developers to retrieve property-level credit scores, loan terms, and compliance metrics. Users can access periodic CSV snapshots, set up alerts for new filings, and explore detailed property dossiers through the HUD Desk web interface.
 
-**Areas:** Company
+**Areas:** Company · Real Estate · Data Platform · HUD · API
 
 ## HUD Desk on APIs.io
 
 Everything profiled for HUD Desk is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/huddesk-com/](https://apis.io/providers/huddesk-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (45)
+
+- [HUD Desk 7f4e9b2c1a8d5e3f6b0c4d2e9a1f8c3d.txt API](https://apis.io/apis/huddesk-com/huddesk-com-7f4e9b2c1a8d5e3f6b0c4d2e9a1f8c3d-txt-api/) — The 7f4e9b2c1a8d5e3f6b0c4d2e9a1f8c3d.txt API from HUD Desk, for 7f4e9b2c1a8d5e3f6b0c4d2e9a1f8c3d.txt.
+- [HUD Desk About The Data API](https://apis.io/apis/huddesk-com/huddesk-com-about-the-data-api/) — The About The Data API from HUD Desk, for about the data.
+- [HUD Desk Benchmarks API](https://apis.io/apis/huddesk-com/huddesk-com-benchmarks-api/) — The Benchmarks API from HUD Desk, for benchmarks.
+- [HUD Desk Billing API](https://apis.io/apis/huddesk-com/huddesk-com-billing-api/) — The Billing API from HUD Desk, for billing.
+- [HUD Desk Brand API](https://apis.io/apis/huddesk-com/huddesk-com-brand-api/) — The Brand API from HUD Desk, for brand.
+- [HUD Desk Categories API](https://apis.io/apis/huddesk-com/huddesk-com-categories-api/) — The Categories API from HUD Desk, for categories.
+- [HUD Desk Checkout API](https://apis.io/apis/huddesk-com/huddesk-com-checkout-api/) — The Checkout API from HUD Desk, for checkout.
+- [HUD Desk Cities API](https://apis.io/apis/huddesk-com/huddesk-com-cities-api/) — The Cities API from HUD Desk, for cities.
+- [HUD Desk Coverage API](https://apis.io/apis/huddesk-com/huddesk-com-coverage-api/) — The Coverage API from HUD Desk, for coverage.
+- [HUD Desk Digest API](https://apis.io/apis/huddesk-com/huddesk-com-digest-api/) — The Digest API from HUD Desk, for digest.
+- [HUD Desk Dossier API](https://apis.io/apis/huddesk-com/huddesk-com-dossier-api/) — The Dossier API from HUD Desk, for dossier.
+- [HUD Desk Embed API](https://apis.io/apis/huddesk-com/huddesk-com-embed-api/) — The Embed API from HUD Desk, for embed.
+- [HUD Desk Embed.js API](https://apis.io/apis/huddesk-com/huddesk-com-embed-js-api/) — The Embed.js API from HUD Desk, for embed.js.
+- [HUD Desk Export.csv API](https://apis.io/apis/huddesk-com/huddesk-com-export-csv-api/) — The Export.csv API from HUD Desk, for export.csv.
+- [HUD Desk Favicon.ico API](https://apis.io/apis/huddesk-com/huddesk-com-favicon-ico-api/) — The Favicon.ico API from HUD Desk, for favicon.ico.
+- [HUD Desk For API](https://apis.io/apis/huddesk-com/huddesk-com-for-api/) — The For API from HUD Desk, for for.
+- [HUD Desk Guides API](https://apis.io/apis/huddesk-com/huddesk-com-guides-api/) — The Guides API from HUD Desk, for guides.
+- [HUD Desk Healthz API](https://apis.io/apis/huddesk-com/huddesk-com-healthz-api/) — The Healthz API from HUD Desk, for healthz.
+- [HUD Desk Legal API](https://apis.io/apis/huddesk-com/huddesk-com-legal-api/) — The Legal API from HUD Desk, for legal.
+- [HUD Desk Llms.txt API](https://apis.io/apis/huddesk-com/huddesk-com-llms-txt-api/) — The Llms.txt API from HUD Desk, for llms.txt.
+- [HUD Desk Lookup API](https://apis.io/apis/huddesk-com/huddesk-com-lookup-api/) — The Lookup API from HUD Desk, for lookup.
+- [HUD Desk MCP API](https://apis.io/apis/huddesk-com/huddesk-com-mcp-api/) — The Mcp API from HUD Desk, for mcp.
+- [HUD Desk Mcp Setup API](https://apis.io/apis/huddesk-com/huddesk-com-mcp-setup-api/) — The Mcp Setup API from HUD Desk, for mcp setup.
+- [HUD Desk Mcp Upgrade API](https://apis.io/apis/huddesk-com/huddesk-com-mcp-upgrade-api/) — The Mcp Upgrade API from HUD Desk, for mcp upgrade.
+- [HUD Desk Media API](https://apis.io/apis/huddesk-com/huddesk-com-media-api/) — The Media API from HUD Desk, for media.
+- [HUD Desk Openapi Public.json API](https://apis.io/apis/huddesk-com/huddesk-com-openapi-public-json-api/) — The Openapi Public.json API from HUD Desk, for openapi public.json.
+- [HUD Desk Ops API](https://apis.io/apis/huddesk-com/huddesk-com-ops-api/) — The Ops API from HUD Desk, for ops.
+- [HUD Desk Pleasant Feeds API](https://apis.io/apis/huddesk-com/huddesk-com-pleasant-feeds-api/) — The Pleasant Feeds API from HUD Desk, for pleasant feeds.
+- [HUD Desk Portal API](https://apis.io/apis/huddesk-com/huddesk-com-portal-api/) — The Portal API from HUD Desk, for portal.
+- [HUD Desk Portfolio API](https://apis.io/apis/huddesk-com/huddesk-com-portfolio-api/) — The Portfolio API from HUD Desk, for portfolio.
+- [HUD Desk Portfolios API](https://apis.io/apis/huddesk-com/huddesk-com-portfolios-api/) — The Portfolios API from HUD Desk, for portfolios.
+- [HUD Desk Preview API](https://apis.io/apis/huddesk-com/huddesk-com-preview-api/) — The Preview API from HUD Desk, for preview.
+- [HUD Desk Records API](https://apis.io/apis/huddesk-com/huddesk-com-records-api/) — The Records API from HUD Desk, for records.
+- [HUD Desk Robots.txt API](https://apis.io/apis/huddesk-com/huddesk-com-robots-txt-api/) — The Robots.txt API from HUD Desk, for robots.txt.
+- [HUD Desk Samples API](https://apis.io/apis/huddesk-com/huddesk-com-samples-api/) — The Samples API from HUD Desk, for samples.
+- [HUD Desk Sitemap.xml API](https://apis.io/apis/huddesk-com/huddesk-com-sitemap-xml-api/) — The Sitemap.xml API from HUD Desk, for sitemap.xml.
+- [HUD Desk States API](https://apis.io/apis/huddesk-com/huddesk-com-states-api/) — The States API from HUD Desk, for states.
+- [HUD Desk Status API](https://apis.io/apis/huddesk-com/huddesk-com-status-api/) — The Status API from HUD Desk, for status.
+- [HUD Desk Stop API](https://apis.io/apis/huddesk-com/huddesk-com-stop-api/) — The Stop API from HUD Desk, for stop.
+- [HUD Desk Telemetry API](https://apis.io/apis/huddesk-com/huddesk-com-telemetry-api/) — The Telemetry API from HUD Desk, for telemetry.
+- [HUD Desk Tools API](https://apis.io/apis/huddesk-com/huddesk-com-tools-api/) — The Tools API from HUD Desk, for tools.
+- [HUD Desk Unsubscribe API](https://apis.io/apis/huddesk-com/huddesk-com-unsubscribe-api/) — The Unsubscribe API from HUD Desk, for unsubscribe.
+- [HUD Desk Watch API](https://apis.io/apis/huddesk-com/huddesk-com-watch-api/) — The Watch API from HUD Desk, for watch.
+- [HUD Desk Webhooks API](https://apis.io/apis/huddesk-com/huddesk-com-webhooks-api/) — The Webhooks API from HUD Desk, for webhooks.
+- [HUD Desk .well Known API](https://apis.io/apis/huddesk-com/huddesk-com-well-known-api/) — The .well Known API from HUD Desk, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HUD Desk Agentic Access](https://apis.io/agentic-access/huddesk-com/huddesk-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Body_checkout_preview_preview__slug__checkout__tier_id__post](https://apis.io/schemas/huddesk-com/huddesk-com-body-checkout-preview-preview-slug-checkout-tier-id-post/)
+- [Body_checkout_root_checkout__tier_id__post](https://apis.io/schemas/huddesk-com/huddesk-com-body-checkout-root-checkout-tier-id-post/)
+- [Body_ops_pilot_reply_post_ops_pilot_reply_post](https://apis.io/schemas/huddesk-com/huddesk-com-body-ops-pilot-reply-post-ops-pilot-reply-post/)
+- [Body_ops_pilot_smtp_post_ops_pilot_smtp_post](https://apis.io/schemas/huddesk-com/huddesk-com-body-ops-pilot-smtp-post-ops-pilot-smtp-post/)
+- [Body_preview_watch_signup_preview__slug__watch_post](https://apis.io/schemas/huddesk-com/huddesk-com-body-preview-watch-signup-preview-slug-watch-post/)
+- [Body_watch_signup_watch_post](https://apis.io/schemas/huddesk-com/huddesk-com-body-watch-signup-watch-post/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Huddesk Com Context](https://apis.io/jsonld/huddesk-com/huddesk-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HUD Desk API Rules](https://apis.io/rules/huddesk-com/huddesk-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HUD Desk Authentication](https://apis.io/security/huddesk-com/huddesk-com-authentication/)
+- [HUD Desk Domain Security](https://apis.io/security/huddesk-com/huddesk-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HUD Desk Plans Pricing](https://apis.io/plans/huddesk-com/huddesk-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://huddesk.com/)
+- [Documentation](https://huddesk.com/guides/fha-221d4-232-refi-multifamily-underwriting)
+- [Getting started](https://huddesk.com/mcp-setup)
+- [API reference](https://huddesk.com/llms.txt)
+- [Terms of service](https://huddesk.com/legal/terms)
+- [Privacy policy](https://huddesk.com/legal/privacy)
+- [Status](https://huddesk.com/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/huddesk-com/](https://apis.io/providers/huddesk-com/).
+**Kin Score 46.5** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 55.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 32.3 |
+
+**Agent readiness 29.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/huddesk-com/](https://apis.io/providers/huddesk-com/).
 
 ## How this profile is made
 
